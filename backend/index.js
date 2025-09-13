@@ -16,10 +16,10 @@ dotenv.config();
 
 // Middleware
 app.use(cors());
-app.use(express.json()); // ✅ Use this instead of body-parser
+app.use(express.json()); 
 
 // Routes
-app.use('/api/auth', authRoutes); // ✅ Public route
+app.use('/api/auth', authRoutes); 
 
 // Protected Routes
 app.use('/api/users', authenticateToken, userRoutes);
